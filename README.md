@@ -1,3 +1,37 @@
+<!-- MRDK-PROFILE-FEATURED -->
+## Repositorios destacados
+
+| Proyecto | Foco |
+| :--- | :--- |
+| [TensorCompact-Engine](https://github.com/murdok1982/TensorCompact-Engine) | Adaptive Tensor Compression, Model Recovery & High-Performance Local Inference Framework |
+| [AUTORAG-FORGE-2.0](https://github.com/murdok1982/AUTORAG-FORGE-2.0) | creacion de rag a partir de PDFs |
+| [HISPANSHIELD-Autonomous-Cyber-Defense-Platform](https://github.com/murdok1982/HISPANSHIELD-Autonomous-Cyber-Defense-Platform) | Plataforma para la ciberdefensa autonoma mediante IA albiterada |
+| [OsintFsocietyHunter](https://github.com/murdok1982/OsintFsocietyHunter) | 🎯 The ultimate OSINT toolkit: investigation graph, confidence scoring, alias families, map, timeline and repor |
+| [HereticFsociety](https://github.com/murdok1982/HereticFsociety) | Training-free language model modification: Remove censorship, suppress slop, reduce sycophancy, and more |
+| [FsocietyHarnessHack](https://github.com/murdok1982/FsocietyHarnessHack) | FsocietyHarnessHack — fork WIP de Harness² para seguridad ofensiva autorizada y simulación. No afiliado a Goog |
+| [murdok-inference-engine](https://github.com/murdok1982/murdok-inference-engine) | motor de inferencia diseñado pensando en una optimizacion de tiempo de respuesta y cambio de paradigma de llm |
+| [ForensatorAAP](https://github.com/murdok1982/ForensatorAAP) | Aplicacion forense de escritorio |
+
+### Últimos repositorios actualizados
+
+| Repositorio | Última actualización | Descripción |
+| :--- | :--- | :--- |
+| [Aplicacion-de-escritorio-para-traduccion-simultanea-de-videollamadas](https://github.com/murdok1982/Aplicacion-de-escritorio-para-traduccion-simultanea-de-videollamadas) | 2026-12-08 | traducccion simultanea en diferentes plataformas de comunicacion |
+| [VRI-App-Video-Remote-Interpreting-](https://github.com/murdok1982/VRI-App-Video-Remote-Interpreting-) | 2026-12-08 | "This app translates video calls in real time, compatible with any client includ |
+| [BitcoinJumper](https://github.com/murdok1982/BitcoinJumper) | 2026-12-08 | Software para saltar bitcoin entre redes y recuperar anonimato |
+| [Arnes_hacker](https://github.com/murdok1982/Arnes_hacker) | 2026-12-08 | Es un harness de hacking que instalas en kali o parrot y lo peta todo de manera  |
+| [rasomware](https://github.com/murdok1982/rasomware) | 2026-12-08 | Muestras de rasomware |
+| [Advanced-Intelligence-Reports](https://github.com/murdok1982/Advanced-Intelligence-Reports) | 2026-12-08 | Informes de inteligencia estratégica, análisis geopolítico y evaluaciones de seg |
+| [AntifraudeBancarioDEMO](https://github.com/murdok1982/AntifraudeBancarioDEMO) | 2026-12-08 | Demo de sistema antifraude bancario con machine learning, monitorización en tiem |
+| [AppForenseAntimalware](https://github.com/murdok1982/AppForenseAntimalware) | 2026-12-08 | Aplicación forense antimalware en Rust para análisis de binarios y detección de  |
+| [AntimalwareHispanPlataform](https://github.com/murdok1982/AntimalwareHispanPlataform) | 2026-12-08 | Plataforma antimalware multiplataforma con análisis por IA — Detección de amenaz |
+| [certificaciones](https://github.com/murdok1982/certificaciones) | 2026-12-08 | certificaciones |
+
+> **Licencias comerciales, soporte y despliegue privado:** gustavolobatoclara@gmail.com · +34 744 641 369  
+> Cada repositorio conserva su licencia; consulta su `LICENSE`/`COMMERCIAL_USE.md`.
+
+---
+
 ```text
 ╔═══════════════════════════════════════════════════════════════════╗
 ║                    SYSTEM BOOT SEQUENCE INITIATED                 ║
