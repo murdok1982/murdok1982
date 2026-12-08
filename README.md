@@ -1,4 +1,10 @@
 <!-- MRDK-PROFILE-FEATURED -->
+## MURDOK GUARDIAN
+
+**Infraestructura privada de licenciamiento, monetización y protección comercial del ecosistema MuRDoK.**  
+Licencias Ed25519 verificables offline, multi-tenant con RLS, suscripciones, pagos con webhooks firmados, API keys, cuotas, soporte, auditoría encadenada y SDKs.  
+Repositorio privado: acceso bajo autorización y contrato. Contacto: **gustavolobatoclara@gmail.com** · **+34 744 641 369**.
+
 ## Repositorios destacados
 
 | Proyecto | Foco |
@@ -16,6 +22,7 @@
 
 | Repositorio | Última actualización | Descripción |
 | :--- | :--- | :--- |
+| [MURDOK-GUARDIAN](https://github.com/murdok1982/MURDOK-GUARDIAN) | 2026-12-08 | Infraestructura privada de licenciamiento, monetización y protección comercial d |
 | [ForensatorAAP](https://github.com/murdok1982/ForensatorAAP) | 2026-12-08 | Aplicacion forense de escritorio |
 | [murdok-inference-engine](https://github.com/murdok1982/murdok-inference-engine) | 2026-12-08 | motor de inferencia diseñado pensando en una optimizacion de tiempo de respuesta |
 | [FsocietyHarnessHack](https://github.com/murdok1982/FsocietyHarnessHack) | 2026-12-08 | FsocietyHarnessHack — fork WIP de Harness² para seguridad ofensiva autorizada y  |
@@ -25,7 +32,6 @@
 | [AUTORAG-FORGE-2.0](https://github.com/murdok1982/AUTORAG-FORGE-2.0) | 2026-12-08 | creacion de rag a partir de PDFs |
 | [TensorCompact-Engine](https://github.com/murdok1982/TensorCompact-Engine) | 2026-12-08 | Adaptive Tensor Compression, Model Recovery & High-Performance Local Inference F |
 | [Aplicacion-de-escritorio-para-traduccion-simultanea-de-videollamadas](https://github.com/murdok1982/Aplicacion-de-escritorio-para-traduccion-simultanea-de-videollamadas) | 2026-12-08 | traducccion simultanea en diferentes plataformas de comunicacion |
-| [VRI-App-Video-Remote-Interpreting-](https://github.com/murdok1982/VRI-App-Video-Remote-Interpreting-) | 2026-12-08 | "This app translates video calls in real time, compatible with any client includ |
 
 > **Licencias comerciales, soporte y despliegue privado:** gustavolobatoclara@gmail.com · +34 744 641 369  
 > Cada repositorio conserva su licencia; consulta su `LICENSE`/`COMMERCIAL_USE.md`.
